@@ -306,6 +306,7 @@
     const collectedDate = new Date(data.collected_at);
 
     document.getElementById("metadata").textContent =
+      `kaspersky-app-main · ` +
       `${startDate.toLocaleString("id-ID")} — ` +
       `${endDate.toLocaleString("id-ID")} · ` +
       `Collected ${collectedDate.toLocaleString("id-ID")}`;
